@@ -1,0 +1,6 @@
+[submodule "dependencies/sam1"]
+	path = dependencies/sam1
+	url = https://github.com/zrporz/segment-anything-1
+[submodule "dependencies/sam2"]
+	path = dependencies/sam2
+	url = https://github.com/facebookresearch/segment-anything-2.git
